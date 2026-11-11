@@ -251,11 +251,17 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>НачислениеУслугЖК</Subsystem>
+			<Constant>УправляющаяКомпания</Constant>
 			<Catalog>Дома</Catalog>
 			<Catalog>Помещения</Catalog>
 			<Catalog>Владельцы</Catalog>
+			<Catalog>Поставщики</Catalog>
+			<Catalog>Услуги</Catalog>
+			<Catalog>ЛицевыеСчета</Catalog>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
+			<Enum>ТипыРасчета</Enum>
+			<InformationRegister>ВладельцыСчетов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

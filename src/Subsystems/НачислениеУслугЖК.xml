@@ -21,6 +21,12 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Дома</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Помещения</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Владельцы</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыРасчета</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Поставщики</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Услуги</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЛицевыеСчета</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ВладельцыСчетов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Constant.УправляющаяКомпания</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
