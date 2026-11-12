@@ -251,6 +251,11 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>НачислениеУслугЖК</Subsystem>
+			<Role>Администратор</Role>
+			<Role>Диспетчер</Role>
+			<Role>Бухгалтер</Role>
+			<Role>Кассир</Role>
+			<Role>Юрист</Role>
 			<Constant>УправляющаяКомпания</Constant>
 			<Catalog>Дома</Catalog>
 			<Catalog>Помещения</Catalog>
