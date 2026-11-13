@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Календарь диспетчера</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="Обновить" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Обновить</CommandName>
+				<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="2"/>
+			</Button>
+			<Button name="НоваяЗаявка" id="3">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.НоваяЗаявка</CommandName>
+				<ExtendedTooltip name="НоваяЗаявкаРасширеннаяПодсказка" id="4"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CalendarField name="День" id="5">
+			<DataPath>День</DataPath>
+			<ContextMenu name="ДеньКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ДеньРасширеннаяПодсказка" id="7"/>
+			<Events>
+				<Event name="OnChange">ДеньПриИзменении</Event>
+			</Events>
+		</CalendarField>
+		<Table name="Заявки" id="8">
+			<ReadOnly>true</ReadOnly>
+			<DataPath>Заявки</DataPath>
+			<ContextMenu name="ЗаявкиКонтекстноеМеню" id="9"/>
+			<AutoCommandBar name="ЗаявкиКоманднаяПанель" id="10"/>
+			<ExtendedTooltip name="ЗаявкиРасширеннаяПодсказка" id="11"/>
+			<SearchStringAddition name="ЗаявкиСтрокаПоиска" id="12">
+				<AdditionSource>
+					<Item>Заявки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаявкиСтрокаПоискаКонтекстноеМеню" id="13"/>
+				<ExtendedTooltip name="ЗаявкиСтрокаПоискаРасширеннаяПодсказка" id="14"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗаявкиСостояниеПросмотра" id="15">
+				<AdditionSource>
+					<Item>Заявки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаявкиСостояниеПросмотраКонтекстноеМеню" id="16"/>
+				<ExtendedTooltip name="ЗаявкиСостояниеПросмотраРасширеннаяПодсказка" id="17"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗаявкиУправлениеПоиском" id="18">
+				<AdditionSource>
+					<Item>Заявки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаявкиУправлениеПоискомКонтекстноеМеню" id="19"/>
+				<ExtendedTooltip name="ЗаявкиУправлениеПоискомРасширеннаяПодсказка" id="20"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Время" id="21">
+					<DataPath>Заявки.Время</DataPath>
+					<ContextMenu name="ВремяКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="ВремяРасширеннаяПодсказка" id="23"/>
+				</LabelField>
+				<LabelField name="Заявка" id="24">
+					<DataPath>Заявки.Заявка</DataPath>
+					<ContextMenu name="ЗаявкаКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ЗаявкаРасширеннаяПодсказка" id="26"/>
+				</LabelField>
+				<LabelField name="Дом" id="27">
+					<DataPath>Заявки.Дом</DataPath>
+					<ContextMenu name="ДомКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ДомРасширеннаяПодсказка" id="29"/>
+				</LabelField>
+				<LabelField name="Помещение" id="30">
+					<DataPath>Заявки.Помещение</DataPath>
+					<ContextMenu name="ПомещениеКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ПомещениеРасширеннаяПодсказка" id="32"/>
+				</LabelField>
+				<LabelField name="Слесарь" id="33">
+					<DataPath>Заявки.Слесарь</DataPath>
+					<ContextMenu name="СлесарьКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="СлесарьРасширеннаяПодсказка" id="35"/>
+				</LabelField>
+				<LabelField name="Контакт" id="36">
+					<DataPath>Заявки.Контакт</DataPath>
+					<ContextMenu name="КонтактКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="КонтактРасширеннаяПодсказка" id="38"/>
+				</LabelField>
+				<LabelField name="Причина" id="39">
+					<DataPath>Заявки.Причина</DataPath>
+					<ContextMenu name="ПричинаКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="ПричинаРасширеннаяПодсказка" id="41"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="День" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>День</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Заявки" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заявки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Время" id="44">
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Заявка" id="45">
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаявкаСлесарю</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Дом" id="46">
+					<Type>
+						<v8:Type>cfg:CatalogRef.Дома</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Помещение" id="47">
+					<Type>
+						<v8:Type>cfg:CatalogRef.Помещения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Слесарь" id="48">
+					<Type>
+						<v8:Type>cfg:CatalogRef.Слесари</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Контакт" id="49">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Причина" id="50">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Обновить" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="НоваяЗаявка" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новая заявка</v8:content>
+				</v8:item>
+			</Title>
+			<Action>НоваяЗаявка</Action>
+		</Command>
+	</Commands>
+</Form>

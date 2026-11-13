@@ -27,6 +27,9 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЛицевыеСчета</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ВладельцыСчетов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Constant.УправляющаяКомпания</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Слесари</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаявкаСлесарю</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КалендарьДиспетчера</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>

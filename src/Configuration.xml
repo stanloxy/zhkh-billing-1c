@@ -263,9 +263,12 @@
 			<Catalog>Поставщики</Catalog>
 			<Catalog>Услуги</Catalog>
 			<Catalog>ЛицевыеСчета</Catalog>
+			<Catalog>Слесари</Catalog>
+			<Document>ЗаявкаСлесарю</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
+			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
