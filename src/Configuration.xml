@@ -264,12 +264,15 @@
 			<Catalog>Услуги</Catalog>
 			<Catalog>ЛицевыеСчета</Catalog>
 			<Catalog>Слесари</Catalog>
+			<Catalog>ПриборыУчета</Catalog>
 			<Document>ЗаявкаСлесарю</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
+			<InformationRegister>ПоказанияПриборов</InformationRegister>
+			<InformationRegister>УслугиПриборов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

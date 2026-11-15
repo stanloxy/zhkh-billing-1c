@@ -30,6 +30,9 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Слесари</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаявкаСлесарю</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КалендарьДиспетчера</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПриборыУчета</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПоказанияПриборов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УслугиПриборов</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
