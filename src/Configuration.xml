@@ -266,6 +266,7 @@
 			<Catalog>Слесари</Catalog>
 			<Catalog>ПриборыУчета</Catalog>
 			<Document>ЗаявкаСлесарю</Document>
+			<Document>РегистрацияПоказаний</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>

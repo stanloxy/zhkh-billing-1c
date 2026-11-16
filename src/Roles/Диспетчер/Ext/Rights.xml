@@ -488,6 +488,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.РегистрацияПоказаний</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.КалендарьДиспетчера</name>
 		<right>
 			<name>Use</name>

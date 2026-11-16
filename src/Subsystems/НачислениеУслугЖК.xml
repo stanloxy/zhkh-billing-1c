@@ -33,6 +33,7 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПриборыУчета</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПоказанияПриборов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УслугиПриборов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияПоказаний</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
