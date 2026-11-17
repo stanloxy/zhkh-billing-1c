@@ -267,9 +267,11 @@
 			<Catalog>ПриборыУчета</Catalog>
 			<Document>ЗаявкаСлесарю</Document>
 			<Document>РегистрацияПоказаний</Document>
+			<Document>РазоваяРабота</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
+			<Report>ПродажиСлесарей</Report>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
