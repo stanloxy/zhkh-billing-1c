@@ -256,6 +256,7 @@
 			<Role>Бухгалтер</Role>
 			<Role>Кассир</Role>
 			<Role>Юрист</Role>
+			<CommonModule>СкладскойУчет</CommonModule>
 			<Constant>УправляющаяКомпания</Constant>
 			<Catalog>Дома</Catalog>
 			<Catalog>Помещения</Catalog>
@@ -265,17 +266,23 @@
 			<Catalog>ЛицевыеСчета</Catalog>
 			<Catalog>Слесари</Catalog>
 			<Catalog>ПриборыУчета</Catalog>
+			<Catalog>Материалы</Catalog>
+			<Catalog>Склады</Catalog>
 			<Document>ЗаявкаСлесарю</Document>
 			<Document>РегистрацияПоказаний</Document>
 			<Document>РазоваяРабота</Document>
+			<Document>ПриходМатериалов</Document>
+			<Document>РасходМатериалов</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
 			<Report>ПродажиСлесарей</Report>
+			<Report>ОстаткиМатериалов</Report>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
 			<InformationRegister>УслугиПриборов</InformationRegister>
+			<AccumulationRegister>ЗапасыМатериалов</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

@@ -36,6 +36,12 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияПоказаний</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.РазоваяРабота</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Report.ПродажиСлесарей</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Материалы</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Catalog.Склады</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ЗапасыМатериалов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходМатериалов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.РасходМатериалов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиМатериалов</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
