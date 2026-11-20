@@ -42,6 +42,7 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходМатериалов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.РасходМатериалов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиМатериалов</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Тарифы</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
