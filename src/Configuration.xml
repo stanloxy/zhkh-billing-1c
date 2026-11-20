@@ -257,6 +257,7 @@
 			<Role>Кассир</Role>
 			<Role>Юрист</Role>
 			<CommonModule>СкладскойУчет</CommonModule>
+			<CommonModule>РасчетЖКХ</CommonModule>
 			<Constant>УправляющаяКомпания</Constant>
 			<Catalog>Дома</Catalog>
 			<Catalog>Помещения</Catalog>
@@ -282,6 +283,7 @@
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
 			<InformationRegister>УслугиПриборов</InformationRegister>
+			<InformationRegister>Тарифы</InformationRegister>
 			<AccumulationRegister>ЗапасыМатериалов</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
