@@ -274,6 +274,7 @@
 			<Document>РазоваяРабота</Document>
 			<Document>ПриходМатериалов</Document>
 			<Document>РасходМатериалов</Document>
+			<Document>НачислениеУслуг</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
