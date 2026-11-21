@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="Рассчитать" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Рассчитать</CommandName>
+				<ExtendedTooltip name="РассчитатьРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<Pages name="ГруппаСтраницы" id="3">
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<Page name="СтраницаОсновное" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основное</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаОсновноеРасширеннаяПодсказка" id="6"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаШапка" id="7">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="8"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаШапкаЛево" id="9">
+									<Group>Vertical</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаШапкаЛевоРасширеннаяПодсказка" id="10"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаНомерДата" id="11">
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="12"/>
+											<ChildItems>
+												<InputField name="Номер" id="13">
+													<DataPath>Объект.Number</DataPath>
+													<Width>10</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="НомерКонтекстноеМеню" id="14"/>
+													<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="15"/>
+												</InputField>
+												<InputField name="Дата" id="16">
+													<DataPath>Объект.Date</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>от</v8:content>
+														</v8:item>
+													</Title>
+													<Width>14</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
+													<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="Дом" id="19">
+											<DataPath>Объект.Дом</DataPath>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>28</MaxWidth>
+											<ContextMenu name="ДомКонтекстноеМеню" id="20"/>
+											<ExtendedTooltip name="ДомРасширеннаяПодсказка" id="21"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаШапкаПраво" id="22">
+									<Group>Vertical</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаШапкаПравоРасширеннаяПодсказка" id="23"/>
+									<ChildItems>
+										<InputField name="РасчетныйМесяц" id="24">
+											<DataPath>Объект.РасчетныйМесяц</DataPath>
+											<ContextMenu name="РасчетныйМесяцКонтекстноеМеню" id="25"/>
+											<ExtendedTooltip name="РасчетныйМесяцРасширеннаяПодсказка" id="26"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНачисления" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начисления</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаНачисленияРасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<Table name="Начисления" id="29">
+							<DataPath>Объект.Начисления</DataPath>
+							<ContextMenu name="НачисленияКонтекстноеМеню" id="30"/>
+							<AutoCommandBar name="НачисленияКоманднаяПанель" id="31"/>
+							<ExtendedTooltip name="НачисленияРасширеннаяПодсказка" id="32"/>
+							<SearchStringAddition name="НачисленияСтрокаПоиска" id="33">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияСтрокаПоискаКонтекстноеМеню" id="34"/>
+								<ExtendedTooltip name="НачисленияСтрокаПоискаРасширеннаяПодсказка" id="35"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НачисленияСостояниеПросмотра" id="36">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияСостояниеПросмотраКонтекстноеМеню" id="37"/>
+								<ExtendedTooltip name="НачисленияСостояниеПросмотраРасширеннаяПодсказка" id="38"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НачисленияУправлениеПоиском" id="39">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияУправлениеПоискомКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="НачисленияУправлениеПоискомРасширеннаяПодсказка" id="41"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НачисленияНомерСтроки" id="42">
+									<DataPath>Объект.Начисления.LineNumber</DataPath>
+									<Width>3</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="НачисленияНомерСтрокиКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="НачисленияНомерСтрокиРасширеннаяПодсказка" id="44"/>
+								</LabelField>
+								<InputField name="НачисленияЛицевойСчет" id="45">
+									<DataPath>Объект.Начисления.ЛицевойСчет</DataPath>
+									<ContextMenu name="НачисленияЛицевойСчетКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="НачисленияЛицевойСчетРасширеннаяПодсказка" id="47"/>
+								</InputField>
+								<InputField name="НачисленияУслуга" id="48">
+									<DataPath>Объект.Начисления.Услуга</DataPath>
+									<ContextMenu name="НачисленияУслугаКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="НачисленияУслугаРасширеннаяПодсказка" id="50"/>
+								</InputField>
+								<InputField name="НачисленияКоличество" id="51">
+									<DataPath>Объект.Начисления.Количество</DataPath>
+									<Width>8</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="НачисленияКоличествоКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="НачисленияКоличествоРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="НачисленияТариф" id="54">
+									<DataPath>Объект.Начисления.Тариф</DataPath>
+									<ContextMenu name="НачисленияТарифКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="НачисленияТарифРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="НачисленияСумма" id="57">
+									<DataPath>Объект.Начисления.Сумма</DataPath>
+									<Width>9</Width>
+									<ContextMenu name="НачисленияСуммаКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="НачисленияСуммаРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<CheckBoxField name="НачисленияПоНорме" id="60">
+									<DataPath>Объект.Начисления.ПоНорме</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НачисленияПоНормеКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="НачисленияПоНормеРасширеннаяПодсказка" id="62"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительно" id="63">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="64"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДополнительныеРеквизиты" id="65">
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="66"/>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="67">
+			<Type>
+				<v8:Type>cfg:DocumentObject.НачислениеУслуг</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Рассчитать" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать и заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Рассчитать</Action>
+		</Command>
+	</Commands>
+</Form>
