@@ -942,6 +942,17 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.Квитанции</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ВладельцыСчетов</name>
 		<right>
 			<name>Read</name>

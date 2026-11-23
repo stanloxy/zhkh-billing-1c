@@ -281,6 +281,7 @@
 			<Report>ПродажиСлесарей</Report>
 			<Report>ОстаткиМатериалов</Report>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
+			<DataProcessor>Квитанции</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
 			<InformationRegister>УслугиПриборов</InformationRegister>
