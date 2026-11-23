@@ -44,6 +44,7 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиМатериалов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Тарифы</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеУслуг</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Квитанции</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>
