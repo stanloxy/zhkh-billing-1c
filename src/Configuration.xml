@@ -258,6 +258,7 @@
 			<Role>Юрист</Role>
 			<CommonModule>СкладскойУчет</CommonModule>
 			<CommonModule>РасчетЖКХ</CommonModule>
+			<CommonModule>УчетЖКХ</CommonModule>
 			<Constant>УправляющаяКомпания</Constant>
 			<Catalog>Дома</Catalog>
 			<Catalog>Помещения</Catalog>
@@ -287,6 +288,7 @@
 			<InformationRegister>УслугиПриборов</InformationRegister>
 			<InformationRegister>Тарифы</InformationRegister>
 			<AccumulationRegister>ЗапасыМатериалов</AccumulationRegister>
+			<AccumulationRegister>Взаиморасчеты</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
