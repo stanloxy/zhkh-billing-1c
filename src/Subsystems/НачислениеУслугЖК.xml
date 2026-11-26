@@ -46,6 +46,9 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеУслуг</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Квитанции</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.Взаиморасчеты</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыОплаты</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.Оплата</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПечатьЧека</xr:Item>
 		</Content>
 		</Properties>
 		<ChildObjects/>

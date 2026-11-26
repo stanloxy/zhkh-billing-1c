@@ -276,13 +276,16 @@
 			<Document>ПриходМатериалов</Document>
 			<Document>РасходМатериалов</Document>
 			<Document>НачислениеУслуг</Document>
+			<Document>Оплата</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
+			<Enum>СпособыОплаты</Enum>
 			<Report>ПродажиСлесарей</Report>
 			<Report>ОстаткиМатериалов</Report>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<DataProcessor>Квитанции</DataProcessor>
+			<DataProcessor>ПечатьЧека</DataProcessor>
 			<InformationRegister>ВладельцыСчетов</InformationRegister>
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
 			<InformationRegister>УслугиПриборов</InformationRegister>
