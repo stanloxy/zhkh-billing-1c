@@ -283,6 +283,7 @@
 			<Enum>СпособыОплаты</Enum>
 			<Report>ПродажиСлесарей</Report>
 			<Report>ОстаткиМатериалов</Report>
+			<Report>Эквайринг</Report>
 			<DataProcessor>КалендарьДиспетчера</DataProcessor>
 			<DataProcessor>Квитанции</DataProcessor>
 			<DataProcessor>ПечатьЧека</DataProcessor>
