@@ -1022,6 +1022,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.Эквайринг</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.КалендарьДиспетчера</name>
 		<right>
 			<name>Use</name>
