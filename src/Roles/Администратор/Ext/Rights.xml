@@ -1033,6 +1033,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РасчетыСЛицевымиСчетами</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.КалендарьДиспетчера</name>
 		<right>
 			<name>Use</name>
