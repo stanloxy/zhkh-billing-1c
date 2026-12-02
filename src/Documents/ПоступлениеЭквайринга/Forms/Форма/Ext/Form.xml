@@ -1,0 +1,21 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		</AutoCommandBar>
+	<ChildItems>
+		<InputField name="Оплата" id="3"><DataPath>Объект.Оплата</DataPath><ContextMenu name="ОплатаКонтекстноеМеню" id="4"/><ExtendedTooltip name="ОплатаРасширеннаяПодсказка" id="5"/><Events><Event name="OnChange">ОплатаПриИзменении</Event></Events></InputField><InputField name="СуммаОплаты" id="6"><DataPath>Объект.СуммаОплаты</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="СуммаОплатыКонтекстноеМеню" id="7"/><ExtendedTooltip name="СуммаОплатыРасширеннаяПодсказка" id="8"/></InputField><InputField name="Комиссия" id="9"><DataPath>Объект.Комиссия</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="КомиссияКонтекстноеМеню" id="10"/><ExtendedTooltip name="КомиссияРасширеннаяПодсказка" id="11"/></InputField><InputField name="СуммаПоступления" id="12"><DataPath>Объект.СуммаПоступления</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="СуммаПоступленияКонтекстноеМеню" id="13"/><ExtendedTooltip name="СуммаПоступленияРасширеннаяПодсказка" id="14"/></InputField></ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="67">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПоступлениеЭквайринга</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		</Commands>
+</Form>
