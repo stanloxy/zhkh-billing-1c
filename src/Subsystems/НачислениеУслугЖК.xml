@@ -43,11 +43,14 @@
 			<xr:Item xsi:type="xr:MDObjectRef">Document.РасходМатериалов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиМатериалов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Тарифы</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ПоверкиПриборов</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеУслуг</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.Квитанции</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.Взаиморасчеты</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Enum.СпособыОплаты</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Document.Оплата</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеЭквайринга</xr:Item>
+			<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЭквайринговыеПоступления</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ПечатьЧека</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Report.Эквайринг</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Report.РасчетыСЛицевымиСчетами</xr:Item>

@@ -1,0 +1,2 @@
+# XML files exported by 1C may use CRLF.
+*.xml whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

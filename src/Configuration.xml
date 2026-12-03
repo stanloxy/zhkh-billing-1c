@@ -277,6 +277,7 @@
 			<Document>РасходМатериалов</Document>
 			<Document>НачислениеУслуг</Document>
 			<Document>Оплата</Document>
+			<Document>ПоступлениеЭквайринга</Document>
 			<Enum>ВидыВладельцев</Enum>
 			<Enum>ДокументыЛичности</Enum>
 			<Enum>ТипыРасчета</Enum>
@@ -292,6 +293,8 @@
 			<InformationRegister>ПоказанияПриборов</InformationRegister>
 			<InformationRegister>УслугиПриборов</InformationRegister>
 			<InformationRegister>Тарифы</InformationRegister>
+			<InformationRegister>ПоверкиПриборов</InformationRegister>
+			<InformationRegister>ЭквайринговыеПоступления</InformationRegister>
 			<AccumulationRegister>ЗапасыМатериалов</AccumulationRegister>
 			<AccumulationRegister>Взаиморасчеты</AccumulationRegister>
 		</ChildObjects>
